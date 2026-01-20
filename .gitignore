@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+*/migrations/
+!*/migrations/__init__.py
+
+# venv
+venv/
+env/
+.venv/
+
+# Secrets
+.env
+
+# Media & static
+/media/
+staticfiles/
+static_root/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
